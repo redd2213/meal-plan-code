@@ -3,6 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
+    "postinstall": "prisma generate",
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
@@ -10,6 +11,9 @@
   },
   "dependencies": {
     "@clerk/nextjs": "^6.39.6",
+    "@prisma/adapter-pg": "^7.8.0",
+    "@prisma/client": "^7.8.0",
+    "@tanstack/react-query": "^5.101.2",
     "next": "15.5.20",
     "react": "^19.1.4",
     "react-dom": "^19.1.4"
@@ -22,12 +26,15 @@
     "@types/react-dom": "^19",
     "eslint": "^9",
     "eslint-config-next": "15.5.20",
+    "prisma": "^7.8.0",
     "tailwindcss": "^4",
     "typescript": "^5"
   },
   "allowScripts": {
     "sharp@0.34.5": true,
     "unrs-resolver@1.12.2": true,
-    "@clerk/shared@3.47.8": true
+    "@clerk/shared@3.47.8": true,
+    "prisma@7.8.0": true,
+    "@prisma/engines@7.8.0": true
   }
 }
